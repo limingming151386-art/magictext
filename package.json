@@ -1,0 +1,37 @@
+{
+  "name": "magic-text",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MagicText — 跨平台图片文字任意修改工具 (Windows & Android PWA)",
+  "scripts": {
+    "dev": "vite --host",
+    "prebuild": "node scripts/clean-dist.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host",
+    "cap:sync": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "konva": "^9.3.18",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-konva": "^18.2.10",
+    "tesseract.js": "^5.1.1",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
